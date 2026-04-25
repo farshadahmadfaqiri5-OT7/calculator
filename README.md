@@ -1,2 +1,2 @@
 # calculator
-make a calculator that can do four actions like +-*/
+make a calculator that can do four actions like +-*/ 
